@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Values</title>
+<style>
+  /* ================= GLOBAL ================= */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:"Segoe UI", Arial, sans-serif; }
+  body { background:#f4f8ff; color:#1f2937; min-height:100vh; }
+
+  /* ================= NAVBAR ================= */
+  .nav { display:flex; justify-content:space-between; align-items:center; padding:16px 40px; background:#0f3d91; }
+  .nav a { color:#cfe2ff; margin-left:20px; text-decoration:none; font-weight:500; transition:color 0.3s; }
+  .nav a.active { color:#a6d8ff; }
+  .nav a:hover { color:#a6d8ff; }
+  .logo { color:#fff; font-size:22px; font-weight:bold; }
+
+  /* ================= HERO ================= */
+  .values-hero { text-align:center; padding:80px 20px; background:linear-gradient(135deg, #3b82f6, #60a5fa); color:white; }
+  .values-hero h1 { font-size:42px; margin-bottom:15px; }
+  .values-hero p { font-size:18px; margin-bottom:30px; }
+
+  /* ================= VALUES CARDS ================= */
+  .values-content { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:30px; padding:60px 40px; justify-items:center; }
+  .value-card { background:white; padding:30px; border-radius:16px; box-shadow:0 10px 25px rgba(0,0,0,0.08); text-align:center; transition:transform 0.3s, box-shadow 0.3s; }
+  .value-card:hover { transform:translateY(-8px); box-shadow:0 15px 30px rgba(0,0,0,0.15); }
+
+  .value-card img { width:80px; height:80px; object-fit:cover; margin-bottom:15px; }
+  .value-card h2 { color:#0f3d91; margin-bottom:8px; font-size:20px; }
+  .value-card p { font-size:14px; color:#475569; line-height:1.4; }
+
+  /* ================= FOOTER ================= */
+  .footer { text-align:center; padding:20px; background:#0f3d91; color:#cfe2ff; margin-top:40px; }
+
+  /* ================= MOBILE ================= */
+  @media (max-width:768px) {
+    .values-hero h1 { font-size:32px; }
+    .value-card { width:80%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="values-hero">
+  <h1>Our Values</h1>
+  <p>The principles and beliefs that guide everything we do at BluePrep</p>
+</section>
+
+<!-- VALUES CARDS -->
+<section class="values-content">
+  <div class="value-card">
+    <img src="inge.jpg" alt="Integrity">
+    <h2>Integrity</h2>
+    <p>We act with honesty and transparency in everything we do.</p>
+  </div>
+
+  <div class="value-card">
+    <img src="https://img.icons8.com/fluency/96/000000/open-book.png" alt="Excellence">
+    <h2>Excellence</h2>
+    <p>We strive for the highest standards in teaching and learning.</p>
+  </div>
+
+  <div class="value-card">
+    <img src="https://img.icons8.com/fluency/96/000000/teamwork.png" alt="Collaboration">
+    <h2>Collaboration</h2>
+    <p>We work together to achieve the best outcomes for our students.</p>
+  </div>
+
+  <div class="value-card">
+    <img src="inovation.jpg" alt="Innovation">
+    <h2>Innovation</h2>
+    <p>We embrace creativity and new ideas to improve learning.</p>
+  </div>
+</section>

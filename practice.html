@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice | English Prep</title>
+<link rel="stylesheet" href="practice-style.css">
+</head>
+<body>
+
+<!-- PHONE ENTRY SCREEN -->
+<div id="phoneScreen" class="phone-screen">
+  <div class="phone-box">
+    <h1>Welcome to Practice</h1>
+    <p>Please enter your phone number to continue:</p>
+    <input type="tel" id="phoneInput" placeholder="+998901234567">
+    <button id="phoneBtn">Continue</button>
+  </div>
+</div>
+
+<!-- MAIN CATEGORIES -->
+<section id="main" class="hidden">
+  <h2>Choose Category</h2>
+  <div class="grid">
+    <div class="card" onclick="goGrammar()">Grammar</div>
+    <div class="card" onclick="goReading()">Reading</div>
+    <div class="card" onclick="goVocabulary()">Vocabulary</div>
+  </div>
+</section>
+
+<script src="practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<style>
+  /* ================= GLOBAL ================= */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:"Segoe UI", Arial, sans-serif; }
+  body { background:#f4f8ff; color:#1f2937; min-height:100vh; }
+
+  /* ================= NAVBAR ================= */
+  .nav { display:flex; justify-content:space-between; align-items:center; padding:16px 40px; background:#0f3d91; }
+  .nav a { color:#cfe2ff; margin-left:20px; text-decoration:none; font-weight:500; transition:color 0.3s; }
+  .nav a.active { color:#a6d8ff; }
+  .nav a:hover { color:#a6d8ff; }
+  .logo { color:#fff; font-size:22px; font-weight:bold; }
+
+  /* ================= HERO ================= */
+  .contact-hero { text-align:center; padding:80px 20px; background:linear-gradient(135deg, #3b82f6, #60a5fa); color:white; }
+  .contact-hero h1 { font-size:42px; margin-bottom:15px; }
+  .contact-hero p { font-size:18px; margin-bottom:30px; }
+
+  /* ================= CONTACT FORM ================= */
+  .contact-form {
+    max-width: 500px;
+    margin: 50px auto 80px auto;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  }
+
+  .contact-form h2 {
+    text-align:center;
+    margin-bottom:30px;
+    color:#0f3d91;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width:100%;
+    padding:12px 15px;
+    margin-bottom:20px;
+    border-radius:8px;
+    border:1px solid #94a3b8;
+    outline:none;
+    font-size:14px;
+  }
+
+  .contact-form textarea { resize: vertical; min-height:120px; }
+
+  .contact-form button {
+    width:100%;
+    padding:14px;
+    background:linear-gradient(135deg, #1e66ff, #3b82f6);
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:transform 0.3s, box-shadow 0.3s;
+  }
+
+  .contact-form button:hover {
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(59,130,246,.45);
+  }
+
+  /* ================= FOOTER ================= */
+  .footer { text-align:center; padding:20px; background:#0f3d91; color:#cfe2ff; }
+
+  /* ================= MOBILE ================= */
+  @media (max-width:768px) {
+    .contact-hero h1 { font-size:32px; }
+    .contact-form { margin:40px 20px 60px 20px; padding:30px; }
+  }
+</style>
+</head>
+<body>
+
+
+
+<!-- HERO -->
+<section class="contact-hero">
+  <h1>Contact Us</h1>
+  <p>Have a question? We'd love to hear from you.</p>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-form">
+  <h2>Send Us a Message</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="text" placeholder="Subject" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>

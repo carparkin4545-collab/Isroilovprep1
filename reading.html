@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>English Reading Test</title>
+<style>
+  body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0a3cff,#1e90ff);
+    color:#003366;
+  }
+  .container{
+    max-width:900px;
+    margin:30px auto;
+    background:#fff;
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+  }
+  h1{text-align:center;color:#0a3cff}
+  .text-box{
+    background:#f2f6ff;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+  }
+  .question{
+    margin-bottom:15px;
+    padding:15px;
+    background:#eef3ff;
+    border-radius:12px;
+  }
+  label{display:block;margin:6px 0;cursor:pointer}
+  button{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    background:#0a3cff;
+    color:#fff;
+    cursor:pointer;
+  }
+  button:hover{background:#0033cc}
+  .result{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+    color:#0a3cff;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>English Reading Test (40 Questions)</h1>
+
+<div class="text-box">
+<b>Text:</b><br>
+Tom is a 16-year-old student. He lives in a small town and goes to school every day.
+After school, Tom helps his parents and then studies English. On weekends, he likes
+reading books and playing football with his friends.
+</div>
+
+<form id="test">
+
+<!-- 1–10 -->
+<script>
+const questions = [
+["How old is Tom?", ["14","15","16","17"], 2],
+["Where does Tom live?", ["Big city","Village","Small town","Capital"], 2],
+["What does Tom do after school?", ["Plays games","Helps parents","Sleeps","Watches TV"], 1],
+["What subject does Tom study?", ["Math","English","History","Biology"], 1],
+["What does he do on weekends?", ["Works","Studies","Reads and plays football","Travels"], 2],
+["Tom is a ___", ["teacher","student","doctor","driver"], 1],
+["Does Tom go to school every day?", ["Yes","No","Sometimes","Never"], 0],
+["What sport does Tom like?", ["Basketball","Tennis","Football","Swimming"], 2],
+["Who does Tom play football with?", ["Family","Teachers","Friends","Alone"], 2],
+["What does Tom like reading?", ["Books","News","Letters","Messages"], 0],
+
+["Where does Tom live?", ["In a city","In a town","In a village","Abroad"], 1],
+["How old is Tom?", ["16","18","15","17"], 0],
+["What does he do after school first?", ["Studies","Helps parents","Plays football","Sleeps"], 1],
+["What does Tom do on weekends?", ["Only studies","Only works","Reads books","Nothing"], 2],
+["Tom studies ___", ["Math","English","Physics","IT"], 1],
+["Tom plays football ___", ["Alone","With parents","With friends","With teachers"], 2],
+["Tom is ___ years old.", ["15","16","17","18"], 1],
+["Tom lives in a ___ town.", ["big","modern","small","new"], 2],
+["He goes to school ___", ["sometimes","never","every day","on weekends"], 2],
+["He helps his ___", ["friends","teachers","parents","brother"], 2],
+
+["What does Tom do after school?", ["Helps parents","Plays games","Travels","Sleeps"], 0],
+["What does he like doing?", ["Running","Swimming","Reading","Cooking"], 2],
+["Tom is a ___", ["worker","student","driver","farmer"], 1],
+["Where does Tom study?", ["At home","At school","Online","Abroad"], 1],
+["He reads ___", ["newspapers","books","letters","emails"], 1],
+["He plays football on ___", ["weekdays","weekends","Mondays","Fridays"], 1],
+["Tom studies English ___", ["never","sometimes","after school","at night"], 2],
+["Tom lives with his ___", ["friends","parents","teachers","coach"], 1],
+["Tom likes ___", ["football","basketball","tennis","chess"], 0],
+["Tom is from a ___ town.", ["big","small","capital","old"], 1],
+
+["What does Tom do every day?", ["Plays","Works","Goes to school","Travels"], 2],
+["Tom helps his ___", ["friends","parents","teacher","coach"], 1],
+["Tom studies English ___", ["before school","after school","at night","never"], 1],
+["Tom is ___ years old.", ["14","15","16","17"], 2],
+["Tom likes ___ books.", ["reading","writing","selling","buying"], 0],
+["Tom plays football with ___", ["family","friends","teachers","neighbors"], 1],
+["Tom lives in a ___", ["city","village","small town","country"], 2],
+["What does Tom do on weekends?", ["Works","Studies","Reads and plays football","Sleeps"], 2]
+];
+
+let html = "";
+questions.forEach((q,i)=>{
+  html += `<div class="question">
+  <p>${i+1}. ${q[0]}</p>`;
+  q[1].forEach((opt,j)=>{
+    html += `<label><input type="radio" name="q${i}" value="${j===q[2]?1:0}"> ${opt}</label>`;
+  });
+  html += `</div>`;
+});
+document.write(html);
+</script>
+
+<button type="button" onclick="check()">Check Result</button>
+<div class="result" id="res"></div>
+</form>
+</div>
+
+<script>
+function check(){
+  let score = 0;
+  document.querySelectorAll('input[type=radio]:checked')
+    .forEach(i=>score+=Number(i.value));
+  document.getElementById("res").innerText =
+    "Your score: " + score + " / 40";
+}
+</script>
+
+</body>
+</html>

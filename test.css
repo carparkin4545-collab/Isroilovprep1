@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f3f7ff;text-align:center}
+header{background:#0a3cff;color:white;padding:15px}
+.test{padding:60px 20px}
+.test h1{color:#0a3cff;font-size:36px;margin-bottom:20px}
+.timer{font-size:20px;margin-bottom:30px;color:#ff0000}
+.options{display:flex;justify-content:center;gap:15px;margin-top:20px}
+.options button{padding:12px 20px;border:none;border-radius:12px;
+background:#0a3cff;color:white;font-weight:bold;cursor:pointer}
+.options button:hover{transform:scale(1.1)}

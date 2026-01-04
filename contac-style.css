@@ -1,0 +1,17 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f3f7ff}
+header{background:#0a3cff;color:#fff;padding:15px 30px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:bold}.logo span{color:#ffdd00}
+nav a{color:#fff;margin-left:15px;text-decoration:none}
+nav a.active{border-bottom:2px solid #ffdd00}
+.language-switcher{display:flex;gap:10px}
+.lang-btn{background:transparent;border:none;color:white;font-weight:bold;cursor:pointer}
+.lang-btn.active{background:white;color:#0a3cff;padding:5px 10px;border-radius:8px}
+
+.contact{text-align:center;padding:60px 20px}
+.contact h1{color:#0a3cff;font-size:36px;margin-bottom:30px}
+form{max-width:400px;margin:auto;display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:12px;border-radius:10px;border:1px solid #ccc}
+button{background:linear-gradient(135deg,#0a3cff,#4a7cff);color:white;
+border:none;padding:12px;border-radius:12px;font-weight:bold;cursor:pointer}
+button:hover{transform:scale(1.05)}
